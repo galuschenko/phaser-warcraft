@@ -10,6 +10,12 @@ new Phaser.Game({
   scene: scenes,
   version: import.meta.env.VERSION || '0.0.1',
   backgroundColor: '#0000',
+  physics: {
+    default: 'arcade',
+    arcade: {
+      debug: true,
+    }
+  },
   scale: {
     mode: Phaser.Scale.FIT,
     autoCenter: Phaser.Scale.CENTER_BOTH,

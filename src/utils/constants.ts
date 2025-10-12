@@ -1,5 +1,6 @@
 export const TILES = {
-  DUROTAR: 'durotar'
+  DUROTAR: 'durotar',
+  ELVENMAP: 'elvenmap'
 }
 
 export const SIZES = {
@@ -12,7 +13,8 @@ export const SIZES = {
 
 export const LAYERS = {
   GROUND: 'ground',
-  WALLS: 'walls',
+  OBSTACLES: 'obstacles',
+  WATER: 'water'
 }
 
 export const SPRITES = {

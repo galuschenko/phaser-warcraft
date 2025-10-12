@@ -1,3 +1,3 @@
-import { Durotar } from "./durotar.ts"
+import { Elvenmap } from "./elvenmap.ts"
 
-export const scenes = [Durotar]
+export const scenes = [Elvenmap]
